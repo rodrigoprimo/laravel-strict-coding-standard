@@ -1,6 +1,6 @@
 # Laravel strict coding standard
 
-[PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) coding standards for Laravel,
+[PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) coding standards for Laravel,
 do force developers not to use bad design decisions that are supported
 by [Laravel](https://laravel.com)
 
